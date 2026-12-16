@@ -51,11 +51,14 @@ function compare(
 
   const count = pixelmatch(dataList[0], dataList[1], diff.data, width, height, pmOpt);
   const imagesAreSame = count === 0;
+  const totalPixels = width * height;
+  const percentage = totalPixels === 0 ? 0 : count / totalPixels;
   const result = {
     width,
     height,
     imagesAreSame,
     diffCount: count,
+    percentage,
   };
   if (!diffFilename) {
     return Promise.resolve(result);
