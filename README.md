@@ -62,6 +62,7 @@ Create image differential between two images.
   height: number;
   imagesAreSame: boolean;
   diffCount: number;
+  percentage: number;
 }
 ```
 
@@ -69,6 +70,7 @@ Create image differential between two images.
 - `height` - Differential image's height.
 - `imagesAreSame` - It'll be true only if 2 images are same perfectly.
 - `diffCount` - The number of differential pixels.
+- `percentage` - Normalized total difference ranging from `0` (no difference) to `1` (every pixel is different).
 
 ## Available format
 
