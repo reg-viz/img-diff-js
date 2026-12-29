@@ -23,4 +23,5 @@ export interface ImgDiffResult {
   height: number;
   imagesAreSame: boolean;
   diffCount: number;
+  percentage: number;
 }
